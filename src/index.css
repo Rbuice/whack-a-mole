@@ -1,4 +1,3 @@
-
 .hole {
   background: url("/hole.png") no-repeat center/contain;
 }
@@ -7,3 +6,8 @@
   background-image: url("/mole.png");
 }
 
+.moleyard {
+  display: grid;
+  grid-template-columns: 1fr, 1fr, 1fr;
+  grid-template-rows: 1fr, 1fr, 1fr;
+}
