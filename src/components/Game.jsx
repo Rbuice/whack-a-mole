@@ -7,13 +7,15 @@ export default function Game() {
     <div>
       <header>
         <h1>Whack a Mole</h1>
-        <h2>Score: {score}</h2>
-        <button id="restart" className="restarter" onClick={startGame}>
-          Restart
-        </button>
+        <div className="scoreres">
+          <h2 className="score">Score: {score}</h2>
+          <button id="restart" className="restarter" onClick={startGame}>
+            Restart
+          </button>
+        </div>
       </header>
-      <div className="moleyard">
-        <ul>
+      <div>
+        <ul className="moleyard">
           {moles?.map((moleid, i) => (
             <Mole key={moleid} name={i} />
           ))}

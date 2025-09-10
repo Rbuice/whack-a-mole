@@ -6,7 +6,7 @@ export default function App() {
   if (started) {
     return (
       <>
-        <div>
+        <div className="gamedisp">
           <Game />
         </div>
       </>

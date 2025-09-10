@@ -8,6 +8,20 @@
 
 .moleyard {
   display: grid;
-  grid-template-columns: 1fr, 1fr, 1fr;
-  grid-template-rows: 1fr, 1fr, 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  align-content: center;
+}
+header {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  justify-content: center;
+}
+.scoreres {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5ch;
+}
+.score {
+  border: 0.5ch solid black;
 }

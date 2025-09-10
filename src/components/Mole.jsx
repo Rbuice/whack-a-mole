@@ -6,7 +6,6 @@ export default function Mole({ name }) {
     return (
       <div>
         <img src="../../mole.png" alt="Mole" onClick={addScore} />
-        <img src="../../hole.png" alt="Hole" />
       </div>
     );
   } else {
